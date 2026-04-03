@@ -221,6 +221,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-**Created with ❤️ by Aesha Vaghani**
+**Created with  by Aesha Vaghani**
 
 Feel free to explore the website and reach out with any questions or opportunities!
