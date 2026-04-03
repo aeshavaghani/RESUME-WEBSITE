@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Aesha Vaghani</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">AV</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="contact-hero-content">
+                <h1 class="contact-title">Get In Touch</h1>
+                <p class="contact-subtitle">Let's discuss your project and how we can work together</p>
+                <div class="contact-hero-social">
+                    <a href="https://linkedin.com/in/aesha-vaghani" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/aeshavaghani" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:nimavaghani2@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Main Section -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-section">
+                    <h2>Let's Connect</h2>
+                    <p class="contact-intro">
+                        I'm always interested in hearing about new opportunities, exciting projects, 
+                        or just having a chat about technology and development. Feel free to reach out!
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Email</h3>
+                                <a href="mailto:nimavaghani2@gmail.com">nimavaghani2@gmail.com</a>
+                                <p>Best for detailed inquiries</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>LinkedIn</h3>
+                                <a href="https://linkedin.com/in/aesha-vaghani" target="_blank">linkedin.com/in/aesha-vaghani</a>
+                                <p>Let's connect professionally</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>GitHub</h3>
+                                <a href="https://github.com/aeshavaghani" target="_blank">github.com/aeshavaghani</a>
+                                <p>Check out my projects</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Location</h3>
+                                <span>Bhavnagar, Gujarat, India</span>
+                                <p>Available for remote work</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Info -->
+                    <div class="quick-info">
+                        <h3>Quick Response Time</h3>
+                        <div class="response-times">
+                            <div class="response-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Email: Within 24 hours</span>
+                            </div>
+                            <div class="response-item">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn: Within 48 hours</span>
+                            </div>
+                            <div class="response-item">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub: As available</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <div class="form-container">
+                        <h2>Send Me a Message</h2>
+                        <p class="form-intro">
+                            Fill out the form below and I'll get back to you as soon as possible.
+                        </p>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                    <span class="form-error"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                    <span class="form-error"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="form-error"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number (Optional)</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 12345 67890">
+                                <span class="form-error"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="project">Project Collaboration</option>
+                                    <option value="internship">Internship Opportunity</option>
+                                    <option value="job">Job Opportunity</option>
+                                    <option value="question">General Question</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="form-error"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="6" required 
+                                    placeholder="Tell me about your project, opportunity, or question..."></textarea>
+                                <span class="form-error"></span>
+                                <div class="char-count">
+                                    <span id="charCount">0</span> / 500 characters
+                                </div>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    Send me occasional updates about my projects
+                                </label>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary submit-btn">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Send Message
+                                </button>
+                                <button type="button" class="btn btn-secondary reset-btn">
+                                    <i class="fas fa-redo"></i>
+                                    Reset Form
+                                </button>
+                            </div>
+
+                            <div class="form-notice">
+                                <p>
+                                    <i class="fas fa-lock"></i>
+                                    Your information is secure and will never be shared with third parties.
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alternative Contact Methods -->
+    <section class="alternative-contact">
+        <div class="container">
+            <h2>Other Ways to Connect</h2>
+            <div class="alt-contact-grid">
+                <div class="alt-contact-card">
+                    <div class="alt-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Schedule a Call</h3>
+                    <p>Prefer to talk directly? Let's schedule a video call to discuss your project in detail.</p>
+                    <button class="alt-btn" onclick="scheduleCall()">
+                        <i class="fas fa-calendar"></i> Schedule Call
+                    </button>
+                </div>
+
+                <div class="alt-contact-card">
+                    <div class="alt-icon">
+                        <i class="fas fa-file-download"></i>
+                    </div>
+                    <h3>Download Resume</h3>
+                    <p>Get a copy of my detailed resume with all my skills, projects, and achievements.</p>
+                    <button class="alt-btn" onclick="downloadResume()">
+                        <i class="fas fa-download"></i> Download PDF
+                    </button>
+                </div>
+
+                <div class="alt-contact-card">
+                    <div class="alt-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>Contribute on GitHub</h3>
+                    <p>Check out my open-source projects and feel free to contribute or report issues.</p>
+                    <a href="https://github.com/aeshavaghani" target="_blank" class="alt-btn">
+                        <i class="fab fa-github"></i> View GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What types of projects do you work on?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I work on a variety of projects including web development, desktop applications, 
+                        database systems, and automation scripts. I'm particularly interested in projects 
+                        that involve modern web technologies, Python applications, and database design.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Are you available for freelance work?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, I'm available for freelance projects, internships, and part-time opportunities. 
+                        As a student, I have flexible hours and can dedicate significant time to interesting projects. 
+                        Feel free to reach out with your project details!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is your typical response time?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I typically respond to emails within 24 hours and LinkedIn messages within 48 hours. 
+                        For urgent matters, please mention it in your message and I'll try to respond sooner.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you work with remote teams?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! I'm comfortable working with remote teams and have experience with various 
+                        collaboration tools like Git, Slack, and project management platforms. I'm based in 
+                        Bhavnagar, Gujarat but available for remote opportunities worldwide.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Aesha Vaghani. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
